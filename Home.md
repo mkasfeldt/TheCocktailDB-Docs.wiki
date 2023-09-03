@@ -5,6 +5,7 @@
     - [API calls that require a key](#API-calls-that-require-a-key)
     - [API calls that do not require a key](#API-calls-that-do-not-require-a-key)
 * [Errors](#Errors)
+
 * [API Index](API-Index)
 
 ## The Cocktail DB API
