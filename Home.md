@@ -46,9 +46,11 @@ Please refer to the individual API call for more details.
 
 ## Support
 
-The API and site will always remain free to access at its basic level. If you love our service and want extra features you can sign up as a [Patreon supporter](https://www.patreon.com/thedatadb) for $3.00. 
+Email: [thedatadb@gmail.com]("mailto:email@example.com") (_please state if you are a Patreon Supporter_)
 
-You can cancel anytime. Your support pays for the servers bandwidth and development of new features and content.
+The API and site will always remain free to access at its basic level. If you love [The Cocktail DB](https://www.thecocktaildb.com/) and want new features, sign up as a [Patreon supporter](https://www.patreon.com/thedatadb) for $3.00 a month (cancel at any time). 
+
+Your support pays for the servers bandwidth and development of new features and content. Membership allows connection to the TheDataDB Discord channel, newsletter, and release notes.
 
 ## Related Projects
 
