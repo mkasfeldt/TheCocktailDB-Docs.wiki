@@ -4,8 +4,8 @@
 
 <div align="center">
   
-|   |   |
-|---|---|
+|   |   |   |
+|---|---|---|
 |  | [![The Sports DB logo](https://www.thecocktaildb.com/images/logo-tsdb.png 'The Sports DB')](https://www.thesportsdb.com/) | next |
  
 </div>
