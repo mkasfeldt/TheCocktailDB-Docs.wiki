@@ -5,7 +5,8 @@
     - [API calls that require a key](#API-calls-that-require-a-key)
     - [API calls that do not require a key](#API-calls-that-do-not-require-a-key)
 * [Errors](#Errors)
-
+* [Support](#Support)
+* [Related Projects](#Related-Projects)
 * [API Index](API-Index)
 
 ## The Cocktail DB API
@@ -36,10 +37,19 @@ The **_bold and italicized_** items indicate values that must be changed and are
 Please refer to the individual API call for more details.
 
 ## Errors
+
 | Error | Text | Description |
 | --- | ---| --- |
 | **403** | Forbidden | The server understands the request but will not authorize it. Verify your API call is well-formatted. |
 | **404** | Not Found | The server cannot find the the requested page/data. Verify that the API call is valid.|
 | **KEY** | None | The server processes the API call and returns a JSON string, but the key is not a production key. The returned JSON string will contain "Only For Patreon supporters sorry" and not provide the data you requested. Verify your production key and if needed get a subscription at [The Cocktail DB Patreon Supporter](https://www.patreon.com/thedatadb). |
+
+## Support
+
+The API and site will always remain free to access at its basic level. If you love our service and want extra features you can sign up as a [Patreon supporter](https://www.patreon.com/thedatadb) for $2
+You can cancel anytime. This allows us to pay for the servers and bandwidth and develop new features and content.
+
+## Related Projects
+
 
 
