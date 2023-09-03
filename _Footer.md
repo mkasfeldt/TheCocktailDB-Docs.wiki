@@ -4,7 +4,7 @@
 
 <div align="center">
 
-<h2> © 2023 TheCocktailDB. Proudly built in the UK <img src="https://www.thecocktaildb.com/images/icons/flags/big/16/gb.png"> </h2>
+** © 2023 TheCocktailDB. Proudly built in the UK <img src="https://www.thecocktaildb.com/images/icons/flags/big/16/gb.png">
 
 [![The Cocktail DB](https://www.thecocktaildb.com/images/logo.png 'The Cocktail DB')](https://www.thecocktaildb.com/)
 
