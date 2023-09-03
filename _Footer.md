@@ -7,7 +7,7 @@
 
 [![The Sports DB](https://www.thecocktaildb.com/images/logo-tsdb.png 'The Sports DB')](https://www.thesportsdb.com/) &emsp; [![The Audio DB](https://www.thecocktaildb.com/images/logo-tadb.png 'The Audio DB')](https://www.theaudiodb.com/) &emsp; [![The Meal DB](https://www.thecocktaildb.com/images/logo-tmdb.png 'The MealDB')](https://www.mealdb.com/)
 
-### Documentation by Matthew Kasfeldt at the Scribery
+### Documentation provided by Matthew Kasfeldt at the Scribery
 
 </div>
 
