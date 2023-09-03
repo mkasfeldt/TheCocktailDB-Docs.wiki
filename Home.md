@@ -16,16 +16,22 @@ The free API key allows up to 100 results per query for most search calls. The p
 
 ### API calls that require an API key will follow the below schema:
 
-ht<span>tps://</span>www.thecocktaildb.com/api/json/v1/**_Your_API_Key_**/**_API_Call_**.php**_Required/Optional_Querry_String_**
+ht<span>tps://</span>www.thecocktaildb.com/api/json/v1/**_Your_API_Key_**\/**_API_Call_**\.php **_Required_Optional_Query_String_**
 
 The **_bold and italicized_** items indicate values that must be changed and are as follows:
 * **_Your_API_Key_**: The free or your production API key.
 * **_API_Call_**: The name of the API call (e.g. search, list, lookup).
-* **_Required/Optional_Querry_String_**: If the API call requires a query it will be entered at the end of the call (see the individual API calls for more details). API calls that do not require queries will not require a query.
+* **_Required_Optional_Query_String_**: If the API call requires a query it will be entered at the end of the call (see the individual API calls for more details). API calls that do not require queries will not require a query.
 
 ### API calls that do not require and API key:
 
 Please refer to the individual API call for more details.
 
+## Errors
+| Error | Text | Description |
+| --- | ---| --- |
+| **403** | Forbidden | The server understands the request but will not authorize it. Verify your API call is well-formatted. |
+| **404** | Not Found | The server cannot find the the requested page/data. Verify that the API call is valid.|
+| **KEY** | None | The server processes the API call and returns a JSON string, but the key is not a production key. The returned JSON string will contain "Only For Patreon supporters sorry" and not provide the data you requested. Verify your production key and if needed get a subscription at [The Cocktail DB Patreon Supporter](https://www.patreon.com/thedatadb). |
 
 
