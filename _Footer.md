@@ -6,6 +6,10 @@
   [![The Sports DB logo](https://www.thecocktaildb.com/images/logo-tsdb.png 'The Sports DB')](https://www.thesportsdb.com/)
 </p>
 
+a
+
 [<img src="[img/myImage.png](https://www.thecocktaildb.com/images/logo-tsdb.png)">](https://www.thesportsdb.com/)
+
+b
 
 [![The Sports DB logo](https://www.thecocktaildb.com/images/logo-tsdb.png 'The Sports DB')](https://www.thesportsdb.com/)
