@@ -46,7 +46,8 @@ Please refer to the individual API call for more details.
 
 ## Support
 
-The API and site will always remain free to access at its basic level. If you love our service and want extra features you can sign up as a [Patreon supporter](https://www.patreon.com/thedatadb) for $2
+The API and site will always remain free to access at its basic level. If you love our service and want extra features you can sign up as a [Patreon supporter](https://www.patreon.com/thedatadb) for $3.00. 
+
 You can cancel anytime. This allows us to pay for the servers and bandwidth and develop new features and content.
 
 ## Related Projects
