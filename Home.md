@@ -17,7 +17,7 @@ The production key provides access to advanced features: multiple ingredient fil
 
 ## Rate Limits
 
-The free API key allows up to 100 results per query for most search calls. The production API key provides the full results of all search calls and allows the adding of new cocktails and images.
+The free API key allows up to 100 results per query for most search calls. The production API key provides the full results of all search calls and allows the adding of new cocktails and images. To get a production API key  [Subscribe to The Cocktail DB through Patreon](https://www.patreon.com/thedatadb)
 
 ## Schema
 
