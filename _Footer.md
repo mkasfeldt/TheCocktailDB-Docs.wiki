@@ -2,6 +2,7 @@
 ***
 <p align="center">© 2023 TheCocktailDB. Proudly built in the UK <img src="https://www.thecocktaildb.com/images/icons/flags/big/16/gb.png"> &emsp; Documentation by Matthew Kasfeldt at the Scribery</p>
 
-<p align="center">[![The Sports DB logo](https://www.thecocktaildb.com/images/logo-tsdb.png 'The Sports DB')](https://www.thesportsdb.com/) </p>
+<p align="center"></p>
+[![The Sports DB logo](https://www.thecocktaildb.com/images/logo-tsdb.png 'The Sports DB')](https://www.thesportsdb.com/)
 
-[![A mushroom-head robot](/assets/images/codey.jpg 'Codey the Codecademy mascot')](https://codecademy.com)
+[![A mushroom-head robot](https://www.thecocktaildb.com/images/logo-tsdb.png 'Codey the Codecademy mascot')](https://codecademy.com)
