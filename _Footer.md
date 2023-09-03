@@ -5,4 +5,4 @@
 <p align="center"></p>
 [![The Sports DB logo](https://www.thecocktaildb.com/images/logo-tsdb.png 'The Sports DB')](https://www.thesportsdb.com/)
 
-[![A mushroom-head robot](https://www.thecocktaildb.com/images/logo-tsdb.png 'Codey the Codecademy mascot')](https://codecademy.com)
+[![The Sports DB logo](https://www.thecocktaildb.com/images/logo-tsdb.png 'Codey the Codecademy mascot')](https://codecademy.com)
