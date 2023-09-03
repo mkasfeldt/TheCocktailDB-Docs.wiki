@@ -46,7 +46,7 @@ Please refer to the individual API call for more details.
 
 ## Support
 
-### Email: [thedatadb@gmail.com](mailto:thedatadb@gmail.com) &emsp; <span style="font-size:14px;"> _Please state if you are a Patreon Supporter_ </span>
+### Email: [thedatadb@gmail.com](mailto:thedatadb@gmail.com) &emsp; <span style="font-size:12px;"> _Please state if you are a Patreon Supporter_ </span>
 
 The API and site will always remain free to access at its basic level. If you love [The Cocktail DB](https://www.thecocktaildb.com/) and want new features, sign up as a [Patreon supporter](https://www.patreon.com/thedatadb) for $3.00 a month (cancel at any time). 
 
