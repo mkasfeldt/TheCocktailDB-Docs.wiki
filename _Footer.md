@@ -5,10 +5,11 @@
 <div align="center">
 
 [![The Cocktail DB](https://www.thecocktaildb.com/images/logo.png 'The Cocktail DB')](https://www.thecocktaildb.com/)
-  
+
+[![The Sports DB](https://www.thecocktaildb.com/images/logo-tsdb.png 'The Sports DB')](https://www.thesportsdb.com/) [![The Audio DB](https://www.thecocktaildb.com/images/logo-tadb.png 'The Audio DB')](https://www.theaudiodb.com/)
 |   |   |   |
 |---|---|---|
-| first | [![The Sports DB](https://www.thecocktaildb.com/images/logo-tsdb.png 'The Sports DB')](https://www.thesportsdb.com/) | [![The Audio DB](https://www.thecocktaildb.com/images/logo-tadb.png 'The Audio DB')](https://www.theaudiodb.com/)| [![The Meal DB](https://www.thecocktaildb.com/images/logo-tmdb.png 'The MealDB')](https://www.mealdb.com/) |
+| [![The Sports DB](https://www.thecocktaildb.com/images/logo-tsdb.png 'The Sports DB')](https://www.thesportsdb.com/) | [![The Audio DB](https://www.thecocktaildb.com/images/logo-tadb.png 'The Audio DB')](https://www.theaudiodb.com/) | [![The Meal DB](https://www.thecocktaildb.com/images/logo-tmdb.png 'The MealDB')](https://www.mealdb.com/) |
 
 </div>
 
