@@ -20,6 +20,6 @@
 | **List all Alcohol Contents** | Returns a JSON object of all alcohol contents (max 100 for free key). | [https://www.thecocktaildb.com/api/json/v1/1/list.php?a=list](https://www.thecocktaildb.com/api/json/v1/1/list.php?a=list) |
 | **Display the Cocktail Thumbnail Image** | Displays the cocktail thumbnail image (100px by 100px). | https://www.thecocktaildb.com/images/media/drink/qgdu971561574065.jpg/preview |
 | **Display the Small Ingredient Image** | Displays the small ingredient image (100px by 100px). | [https://www.thecocktaildb.com/images/ingredients/gin-Small.png](https://www.thecocktaildb.com/images/ingredients/gin-Small.png) |
-| **Display the Medium Ingredient Image** | Displays the medium ingredient image (350px by 350px). | [https://www.thecocktaildb.com/images/ingredients/gin-Medium.png'](https://www.thecocktaildb.com/images/ingredients/gin-Medium.png') |
+| **Display the Medium Ingredient Image** | Displays the medium ingredient image (350px by 350px). | [https://www.thecocktaildb.com/images/ingredients/gin-Medium.png](https://www.thecocktaildb.com/images/ingredients/gin-Medium.png) |
  **Display the Large Ingredient Image** | Displays the largeingredient image (700px by 700px). | [https://www.thecocktaildb.com/images/ingredients/gin.png](https://www.thecocktaildb.com/images/ingredients/gin.png) |
 
