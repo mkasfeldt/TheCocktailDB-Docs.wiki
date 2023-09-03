@@ -16,5 +16,7 @@ The free API key allows up to 100 results per query for most search calls. The p
 
 API calls that require an API key will follow the below schema:
 
-`www.thecocktaildb.com/api/json/v1/{{Your_API_Key}}/{{API_Call}}.php{{Required/Optional_Querry_String}}`
+ht<span>tps://</span>www.thecocktaildb.com/api/json/v1/{{**_Your_API_Key_**}}/{{**_API_Call_**}}.php{{**_Required/Optional_Querry_String_**}}
+
+
 
