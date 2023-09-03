@@ -8,7 +8,7 @@
 
 a
 
-[<img src="[img/myImage.png](https://www.thecocktaildb.com/images/logo-tsdb.png)">](https://www.thesportsdb.com/)
+[<img src="https://www.thecocktaildb.com/images/logo-tsdb.png">](https://www.thesportsdb.com/)
 
 b
 
