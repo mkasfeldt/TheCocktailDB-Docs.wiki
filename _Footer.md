@@ -12,4 +12,4 @@
 </div>
 
 
-[![The Audio DB](https://www.thecocktaildb.com/images/logo-tadb.png 'The Audio DB')](https://www.theaudiodb.com/)
+[![The Cocktail DB](https://www.thecocktaildb.com/images/logo.png 'The Cocktail DB')](https://www.thecocktaildb.com/)
