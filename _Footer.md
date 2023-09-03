@@ -6,9 +6,9 @@
   
 |   |   |   |
 |---|---|---|
-| first | [![The Sports DB logo](https://www.thecocktaildb.com/images/logo-tsdb.png 'The Sports DB')](https://www.thesportsdb.com/) | 3rd |
+| first | [![The Sports DB](https://www.thecocktaildb.com/images/logo-tsdb.png 'The Sports DB')](https://www.thesportsdb.com/) | [![The Audio DB](https://www.thecocktaildb.com/images/logo-tadb.png 'The Audio DB')](https://www.theaudiodb.com/)|
  
 </div>
 
 
-[![The Sports DB logo](https://www.thecocktaildb.com/images/logo-tsdb.png 'The Sports DB')](https://www.thesportsdb.com/)
+[![The Audio DB](https://www.thecocktaildb.com/images/logo-tadb.png 'The Audio DB')](https://www.theaudiodb.com/)
