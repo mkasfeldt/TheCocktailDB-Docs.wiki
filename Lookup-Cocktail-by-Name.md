@@ -12,11 +12,11 @@ ht<span>tps://</span>www.thecocktaildb.com/api/json/v1/1/search/.php?=**_Cocktai
 Returns a JSON object of 'drinks' that contains an array of cocktails with key-pairs that provide information about it. The array will contain a maximum of 100 cocktails for the free API key.
 
 ### JSON Return Format
-**A drinks object that contains an array of drinks with the following fields**
-| Key Name | Description |
+**A drinks object that contains an array of drinks with the following fields:**
+| Key Name | Value |
 |------------|-------------|
-| `idDrink` | The cocktail ID. |
-| `strDrink` | The the cocktail name. |
+| `idDrink` | The cocktail ID |
+| `strDrink` | The the cocktail name |
 | `strDrinkAlternate` | The cocktail's alternate name or `None` if none exists. |
 | `strTags` | A comma delimited string of the cocktail's classification(s). |
 | `strVideo` | The URL of a video about the cocktail  or `None` if none exists. |
