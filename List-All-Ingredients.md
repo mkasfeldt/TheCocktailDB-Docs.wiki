@@ -5,10 +5,10 @@ The API call to list all ingredients by name.
 # Format
 ## API Call
 
-### Free key API Call
+### Free Key API Call
 ht<span>tps://</span>www.thecocktaildb.com/api/json/v1/1/list.php?i=list
 
-### Subscriber API Call
+### Subscriber API Call ([Subscribe to The Cocktail DB through Patreon](https://www.patreon.com/thedatadb))
 ht<span>tps://</span>www.thecocktaildb.com/api/json/v2/**_API_Key_**/list.php?i=list
 * Replace **_API_Key_** with your API key
 
