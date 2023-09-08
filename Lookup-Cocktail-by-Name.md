@@ -21,29 +21,29 @@ Returns a JSON object of 'drinks' that contains an array of cocktails with key-p
 **A drinks object that contains an array of drinks with the following fields:**
 | Key Name | Value |
 |------------|-------------|
-| `idDrink` | The cocktail ID |
-| `strDrink` | The the cocktail name |
-| `strDrinkAlternate` | The cocktail's alternate name or `None` if none exists. |
-| `strTags` | A comma delimited string of the cocktail's classification(s). |
-| `strVideo` | The URL of a video about the cocktail  or `None` if none exists. |
-| `strCategory` | a comma delimited string of the cocktail's categories. |
-| `strIBA` | The International Bartenders Association classification of the cocktail or `None` if none exists. |
-| `strAlcoholic` | Alcoholic if the cocktail contains alcohol  or Non-Alcholic if the cocktail does not contain alcohol. |
-| `strGlass` | The type of glass for the cocktail. |
-| `strInstructions` | English instructions on how to make the cocktail or `None` if none exists. |
-| `strInstructionsES` | Spanish instructions on how to make the cocktail or `None` if none exists. |
-| `strInstructionsDE` | German instructions on how to make the cocktail or `None` if none exists. |
-| `strInstructionsFR` | French instructions on how to make the cocktail or `None` if none exists. |
-| `strInstructionsIT` | Italian instructions on how to make the cocktail or `None` if none exists. |
-| `strInstructionsZH-HANS` | Simplified Chinese instructions on how to make the cocktail or `None` if none exists. |
-| `strInstructionsZH-HANT` | Traditional instructions on how to make the cocktail or `None` if none exists. |
-| `strDrinkThumb` | The 100px by 100px thumbnail image of the cocktail or `None` if none exists. |
-| `strIngredient1 to 15` | Up to 15 ingredients can be used to make a drink. The first ingredient key name is strIngredient1 and the fifteenth is strIngredient15. Each field will contain an ingredient that is contained in the database or `None` if none exists. The list of ingredients can be found by using the [List All Ingredients](List-All-Ingredients) API call (**_Note:_** _this API call will only return 100 results unless you are using the subscriber version of the API call_). |
-| `strMeasure1 to 15` | Up to 15 measurements that correspond to the ingredients can be used to make a drink. The first measure key name is strMeasure1 and the fifteenth is strMeasure15. Each field will contain the measurement for the corresponding ingredient or `None` if none exists. |
-| `strImageSource` | The URL of the cocktail's image or `None` if none exists. |
-| `strImageAttribution` | The name of the person who contributed the image or `None` if none exists. |
-| `strCreativeCommonsConfirmed` | `Yes` if the image is part of Creative Commons or `No` if it is not. |
-| `dateModified` | The date the image has been modified or `None` if none exists. |
+| `idDrink` | (integer) The cocktail ID. |
+| `strDrink` | (string) The cocktail name. |
+| `strDrinkAlternate` | (string) The cocktail's alternate name or `None` if none exists. |
+| `strTags` | (string) A comma delimited string of the cocktail's classification(s). |
+| `strVideo` | (string) The URL of a video about the cocktail  or `None` if none exists. |
+| `strCategory` | (string) a comma delimited string of the cocktail's categories. |
+| `strIBA` | (string) The International Bartenders Association classification of the cocktail or `None` if none exists. |
+| `strAlcoholic` | (string) Alcoholic if the cocktail contains alcohol  or Non-Alcholic if the cocktail does not contain alcohol. |
+| `strGlass` | (string) The type of glass for the cocktail. |
+| `strInstructions` | (string) English instructions on how to make the cocktail or `None` if none exists. |
+| `strInstructionsES` | (string) Spanish instructions on how to make the cocktail or `None` if none exists. |
+| `strInstructionsDE` | (string) German instructions on how to make the cocktail or `None` if none exists. |
+| `strInstructionsFR` | (string) French instructions on how to make the cocktail or `None` if none exists. |
+| `strInstructionsIT` | (string) Italian instructions on how to make the cocktail or `None` if none exists. |
+| `strInstructionsZH-HANS` | (string) Simplified Chinese instructions on how to make the cocktail or `None` if none exists. |
+| `strInstructionsZH-HANT` | (string) Traditional instructions on how to make the cocktail or `None` if none exists. |
+| `strDrinkThumb` | (string) The 100px by 100px thumbnail image of the cocktail or `None` if none exists. |
+| `strIngredient1 to 15` | (string) Up to 15 ingredients can be used to make a drink. The first ingredient key name is strIngredient1 and the fifteenth is strIngredient15. Each field will contain an ingredient that is contained in the database or `None` if none exists. The list of ingredients can be found by using the [List All Ingredients](List-All-Ingredients) API call (**_Note:_** _this API call will only return 100 results unless you are using the subscriber version of the API call_). |
+| `strMeasure1 to 15` | (string) Up to 15 measurements that correspond to the ingredients can be used to make a drink. The first measure key name is strMeasure1 and the fifteenth is strMeasure15. Each field will contain the measurement for the corresponding ingredient or `None` if none exists. |
+| `strImageSource` | (string) The URL of the cocktail's image or `None` if none exists. |
+| `strImageAttribution` | (string) The name of the person who contributed the image or `None` if none exists. |
+| `strCreativeCommonsConfirmed` | (string) `Yes` if the image is part of Creative Commons or `No` if it is not. |
+| `dateModified` | (date) The date the image has been modified or `None` if none exists. |
  
 # Example
 
