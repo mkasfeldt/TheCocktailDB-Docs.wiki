@@ -6,11 +6,11 @@ The API call to list all cocktails with a specified name.
 ## API Call
 
 ### Free key API Call
-ht<span>tps://</span>www.thecocktaildb.com/api/json/v1/1/search/.php?=**_Cocktail_Name_**
+ht<span>tps://</span>www.thecocktaildb.com/api/json/v1/1/search.php?=**_Cocktail_Name_**
 * Replace **_Cocktail_Name_** with the cocktail name (e.g. Negroni)
 
 ### Subscriber API Call
-ht<span>tps://</span>www.thecocktaildb.com/api/json/v2/**_API_Key_**/search/.php?=**_Cocktail_Name_**
+ht<span>tps://</span>www.thecocktaildb.com/api/json/v2/**_API_Key_**/search.php?=**_Cocktail_Name_**
 * Replace **_API_Key_** with your API key
 * Replace **_Cocktail_Name_** with the cocktail name (e.g. Negroni)
 
